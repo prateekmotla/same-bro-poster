@@ -1329,6 +1329,10 @@
     "youtube": {
       "id": "P_l7XWK4a_c",
       "at": "2026-12-01T21:55:46Z"
+    },
+    "instagram": {
+      "id": "17968227122991599",
+      "at": "2026-12-06T12:31:22Z"
     }
   },
   "105b-body-fix-09-burn-first-aid": {
@@ -1395,6 +1399,12 @@
     "youtube": {
       "id": "SPLbKWhg76k",
       "at": "2026-12-05T21:25:52Z"
+    }
+  },
+  "111-no-added-sugar-trick": {
+    "youtube": {
+      "id": "rfc31Ucdabc",
+      "at": "2026-12-06T12:30:22Z"
     }
   }
 }
