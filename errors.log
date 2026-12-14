@@ -12,3 +12,4 @@
 2026-10-30T08:21:54Z 003-91-percent instagram: Instagram container failed 400: {"error":{"message":"API access blocked.","type":"OAuthException","code":200,"fbtrace_id":"AJclPI2SoKR8kgDvimCzPxL"}}
 2026-11-09T16:34:27Z 048-train-late-full-refund youtube: <HttpError 400 when requesting None returned "The request metadata specifies an invalid video description.". Details: "[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'locationType': 'other'}]">
 2026-11-13T08:35:02Z 049-zero-percent-loan-apr instagram: Instagram processing failed: {'status_code': 'ERROR', 'status': 'ERROR', 'id': '17965154280036552'}
+2026-12-14T04:31:49Z 116b-body-fix-20-knuckle-cracking instagram: Instagram container failed 500: {"error":{"message":"An unknown error has occurred.","type":"OAuthException","code":1,"fbtrace_id":"APppD95QuIK52yzrJX901mP"}}
